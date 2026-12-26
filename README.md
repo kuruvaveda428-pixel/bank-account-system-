@@ -151,7 +151,7 @@ Add user authentication.
 Generate downloadable account statements.
 Author
 
-Your Name
+kuruva vedavathi
 
 License
 
